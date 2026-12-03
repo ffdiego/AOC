@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="AOC25.csproj" />
+  <Project Path="AOC.Common/AOC.csproj" Id="4ce31dbb-830d-4a1c-b9fc-969e456b480b" />
+  <Project Path="AOC24/AOC24.csproj" />
+  <Project Path="AOC25/AOC25.csproj" />
+  <Project Path="AOC26/AOC26.csproj" Id="a152c071-c7f5-4eb5-98e1-62cf22ae023f" />
 </Solution>
